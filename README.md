@@ -25,7 +25,7 @@ URLが生成される。
 
 生成されたURLをブラウザで開いて、認証を通す。
 
-main.py 実行する（例：python -m C:\Users\XXX\OneDrive\ドキュメント\discordbot\一時チャンネルbot\src\main.py）。
+cmdでディレクトリをC:\Users\xxx\OneDrive\ドキュメント\discordbot\一時チャンネルbotに移動させてから、main.py 実行する（例：python -m src.main）。
 
 Discordで/lobbyを入力して表示されれば成功。
 
